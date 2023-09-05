@@ -1,0 +1,17 @@
+### Installing and using Nest CLI
+_npm install -g @nestjs/cli_
+
+this will install nest globally. Once it is installed test it by running help command . Help command will display all available nest commands.
+
+_nest --help_
+
+Now create a project with below command. This will create a directory with the same name and place the code inside it.
+
+_nest new nest-backend-api_
+
+Now its time to test the new web server. try running below command
+
+_npm run start:dev_
+
+if anyone interested in reading more about the nest cli. Please use this link to explore more about it.
+https://docs.nestjs.com/cli/usages
