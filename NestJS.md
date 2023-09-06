@@ -15,3 +15,9 @@ _npm run start:dev_
 
 if anyone interested in reading more about the nest cli. Please use this link to explore more about it.
 https://docs.nestjs.com/cli/usages
+
+
+## Project Directory Structure
+Entire application source code reside under src folder. and **main.ts** file is the entry point of the application.
+
+Also, It is recommended to create modules inside a NestJS project. It is a recommended practice because it aligns with the framework's design principles, promotes code organization, separation of concerns, and modularity in the application.
