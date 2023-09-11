@@ -20,6 +20,6 @@ https://docs.nestjs.com/cli/usages
 ## Project Directory Structure
 Entire application source code reside under src folder. and **main.ts** file is the entry point of the application.
 
-Also, It is recommended to create modules inside a NestJS project. It is a recommended practice because it aligns with the framework's design principles, promotes code organization, separation of concerns, and modularity in the application.
+It is recommended to create modules inside a NestJS project. AppModule is default module of the NestJS project. Also, It is a recommended practice because it aligns with the framework's design principles, promotes code organization, separation of concerns, and modularity in the application.
 
 ![image](https://github.com/diwakarrjit/nodejs-training/assets/198263/c28b59b7-3345-4e21-8999-8790434f9af4)
