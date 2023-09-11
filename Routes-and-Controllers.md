@@ -13,6 +13,8 @@ In technical terms, an API route is a specific endpoint or URL (Uniform Resource
 
 API routes serve as entry points for making requests to an API, and they define the contract between the client and the server regarding how data should be exchanged. These routes are an essential part of building and interacting with web services and applications.
 
+***
+
 # Controllers
 API controllers are a fundamental component of web applications and APIs, especially in the context of the Model-View-Controller (MVC) architectural pattern. They play a crucial role in handling incoming requests, processing them, and returning appropriate responses. API controllers are a crucial part of designing and building web APIs because they define the entry points and behavior of your API. Below are the primary responsibilities of a controller.
 
