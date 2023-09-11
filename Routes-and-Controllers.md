@@ -24,3 +24,8 @@ API controllers are a fundamental component of web applications and APIs, especi
 1. **Response Generation:** After processing the request and obtaining the necessary data, controllers are responsible for constructing and sending back an HTTP response to the client. This response often includes data (in JSON, XML, or other formats) and an appropriate HTTP status code (e.g., 200 for success, 404 for not found).
 1. **Authentication and Authorization:** Controllers often handle authentication and authorization checks to ensure that the client making the request has the necessary permissions to perform the requested action.
 1. **Validation & Error Handling:**  Controllers may perform validation and sanitization of incoming data to ensure it meets the required criteria and is safe to use within the application. In the event of errors or exceptions, controllers handle error responses and may log details for debugging purposes.
+
+***
+
+# Request Parameters and Responses
+Both request and Response parameters can be of Primitive(Number, String or Boolean) and Complex data types(Object, Array or JSON).
