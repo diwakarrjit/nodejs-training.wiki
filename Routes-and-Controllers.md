@@ -29,3 +29,15 @@ API controllers are a fundamental component of web applications and APIs, especi
 
 # Request Parameters and Responses
 Both request and Response parameters can be of Primitive(Number, String or Boolean) and Complex data types(Object, Array or JSON).
+
+## HTTP Response code
+1. **Informational Responses (1xx)**: These codes indicate that the server has received the request and is continuing to process it. They are usually informational and rarely seen in practice.
+1. **Successful Responses (2xx)**: These codes indicate that the request was successfully received, understood, and accepted by the server.
+ * 200 OK: The request was successful, and the server has returned the requested data.
+ * 201 Created: The request has led to the creation of a new resource on the server.
+ * 204 No Content: The request was successful, but there is no data to return in the response body.
+1. **Redirection Responses (3xx)**: These codes indicate that the client must take additional action to complete the request. They often involve redirection to a different URL. example (301 Moved Permanently, 302 Found (or Temporary Redirect), 303 See Other)
+1. **Client Error Responses (4xx)**: These codes indicate that there was an error on the client side, such as a malformed request or unauthorized access
+Example (400 Bad Request, 401 Unauthorized, 403 Forbidden, 404 Not Found)
+1. **Server Error Responses (5xx)**: These codes indicate that the server encountered an error or is otherwise incapable of performing the request.
+Example (500 Internal Server Error, 502 Bad Gateway, 503 Service Unavailable)
