@@ -1,9 +1,9 @@
 # Data transfer object
-A data transfer object, commonly called a DTO, is an object used to validate data and define data structure sent into your Nest applications. DTOs are similar to interfaces, but differ from interfaces in the following ways:
-* Interfaces are used for type-checking and structure definition.
-* A DTO is used for type-checking, structure definition, and data validation.
-* Interfaces disappear during compilation, as it’s native to TypeScript and doesn't exist in JavaScript.
-* DTOs are defined using classes that are supported in native JavaScript. Hence, it remains after compilation.
+A data transfer object, often referred to as a DTO, serves as an object employed for the validation of data and the specification of data structures transmitted to your Nest applications. While DTOs share similarities with interfaces, they diverge from interfaces in the following aspects:
+* Interfaces are employed for both type-checking and defining the structure of data.
+* A DTO serves the purposes of type-checking, defining data structure, and validating data.
+* Interfaces vanish during compilation because they are inherent to TypeScript and do not exist in JavaScript.
+* DTOs are defined using classes, which are supported in native JavaScript, and therefore, they persist even after compilation.
 DTOs alone can only do type-checking and structure definition. To run data validations using DTOs, you’ll need to use the NestJS ValidationPipe.
 
 # Validation Mechanisms
