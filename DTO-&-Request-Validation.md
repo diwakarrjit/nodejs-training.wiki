@@ -4,6 +4,7 @@ A data transfer object, often referred to as a DTO, serves as an object employed
 * A DTO serves the purposes of type-checking, defining data structure, and validating data.
 * Interfaces vanish during compilation because they are inherent to TypeScript and do not exist in JavaScript.
 * DTOs are defined using classes, which are supported in native JavaScript, and therefore, they persist even after compilation.
+
 DTOs alone can only do type-checking and structure definition. To run data validations using DTOs, you’ll need to use the NestJS ValidationPipe.
 
 # Validation Mechanisms
