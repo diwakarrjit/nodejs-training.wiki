@@ -9,4 +9,4 @@ DTOs alone can only do type-checking and structure definition. To run data valid
 # Validation Mechanisms
 Pipes are used to validate data in NestJS. Data passing through a pipe is evaluated, if it passes the validation test, it is returned unmodified; otherwise, an error is thrown.
 
-NestJS has 8 inbuilt pipes, but you’ll be focusing on the **_ValidationPipe_ ** which makes use of the **_class-validator_** package, because it abstracts a lot of verbose code and makes it easy to validate data using decorators.
+NestJS has 8 inbuilt pipes, but you’ll be focusing on the **_ValidationPipe_** which makes use of the **_class-validator_** package, because it abstracts a lot of verbose code and makes it easy to validate data using decorators.
