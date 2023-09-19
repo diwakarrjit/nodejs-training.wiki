@@ -28,4 +28,9 @@ The Module is comprised of controllers, services, entities and other building bl
 Modules are defined in their own module files, and the class decorator @Module is used to describe them
 
 cli command to create a module
+
 _nest g module user_
+
+cli command to create a controller inside module
+
+_nest g controller user/user --flat_
