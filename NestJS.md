@@ -26,3 +26,6 @@ It is recommended to create modules inside a NestJS project. AppModule is defaul
 
 The Module is comprised of controllers, services, entities and other building blocks.
 Modules are defined in their own module files, and the class decorator @Module is used to describe them
+
+cli command to create a module
+_nest g module user_
